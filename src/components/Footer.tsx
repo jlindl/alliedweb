@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { CookieSettingsLink } from "./analytics/CookieBanner";
 
 export default function Footer() {
   return (
@@ -68,7 +69,7 @@ export default function Footer() {
                 <li><Link href="/privacy-policy" className="hover:underline">Privacy Policy</Link></li>
                 <li><Link href="/terms-conditions" className="hover:underline">Terms & Conditions</Link></li>
                 <li><Link href="/complaints" className="hover:underline">Complaints</Link></li>
-                <li><Link href="/cookies" className="hover:underline">Cookies</Link></li>
+                <li><CookieSettingsLink className="hover:underline" /></li>
               </ul>
             </div>
           </div>

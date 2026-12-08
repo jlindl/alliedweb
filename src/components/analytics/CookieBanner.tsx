@@ -66,3 +66,16 @@ export function CookieBanner() {
     </div>
   );
 }
+
+/** Footer link that reopens the banner so visitors can change their choice. */
+export function CookieSettingsLink({ className }: { className?: string }) {
+  return (
+    <button
+      type="button"
+      onClick={() => window.dispatchEvent(new Event("cookie-consent-open"))}
+      className={className}
+    >
+      Cookie settings
+    </button>
+  );
+}
