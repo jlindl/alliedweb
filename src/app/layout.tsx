@@ -4,6 +4,8 @@ import "./globals.css";
 import ScrollToTopOnNavigation from "../components/ScrollToTopOnNavigation";
 import StayInTouch from "../components/StayInTouch";
 import Footer from "../components/Footer";
+import { GoogleAnalytics } from "../components/analytics/GoogleAnalytics";
+import { CookieBanner } from "../components/analytics/CookieBanner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,6 +42,9 @@ export default function RootLayout({
         {children}
         <StayInTouch />
         <Footer />
+        {/* Google Analytics 4: Consent Mode v2, cookies only after "Accept" in the banner. */}
+        <GoogleAnalytics />
+        <CookieBanner />
       </body>
     </html>
   );
